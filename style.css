@@ -1,0 +1,351 @@
+.background-div {
+    display: flex;
+    border: 1px solid gray;
+    height: 600px;
+    border-width: 30px;
+    border-color: black;
+    background-image: url(https://images.stockcake.com/public/a/7/5/a75bd744-7e5c-45da-9ee2-8930d76eb83e_large/starry-night-forest-stockcake.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    
+}
+
+.horizontal-box {
+    display: flex;
+    width: 1300px;
+    height: 80px;
+    margin-left: 30px;
+    border-radius: 5px;
+}
+
+.site-name {
+    color: orangered;
+    padding-left: 30px;
+    font-family: Arial;
+}
+
+.home{
+color: white;
+padding-left: 200px;
+padding-top: 15px;
+font-family: Arial;
+font-size: 15px;
+font-weight: bold;
+cursor: pointer;
+transition: all 0.5s;
+}
+.home:hover{
+    color: orange;
+    text-decoration: underline;
+    transform: scale(1.1);
+}
+.about {
+    color: white;
+    padding-top: 15px;
+font-family: Arial;
+font-size: 15px;
+font-weight: bold;
+padding-left: 50px;
+cursor: pointer;
+transition: all 0.5s;
+}
+.about:hover{
+    color: orange;
+    text-decoration: underline;
+    transform: scale(1.1);
+}
+.service {
+    color: white;
+     padding-top: 15px;
+font-family: Arial;
+font-size: 15px;
+font-weight: bold;
+padding-left: 50px;
+cursor: pointer;
+transition: all 0.5s;
+}
+.service:hover{
+    color: orange;
+    text-decoration: underline;
+    transform: scale(1.1);
+}
+.design {
+      color: white;
+     padding-top: 15px;
+font-family: Arial;
+font-size: 15px;
+font-weight: bold;
+padding-left: 50px;
+cursor: pointer;
+transition: all 0.5s;
+}
+.design:hover{
+    color: orange;
+    text-decoration: underline;
+    transform: scale(1.1);
+}
+.contact {
+color: white;
+padding-top: 15px;
+font-family: Arial;
+font-size: 15px;
+font-weight: bold;
+padding-left: 50px;
+cursor: pointer;
+transition: all 0.5s;
+}
+.contact:hover{
+    color: orange;
+    text-decoration: underline;
+    transform: scale(1.1);
+}
+.search-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-left: 53px;
+    margin-top: 10px;
+}
+
+.search-wrapper i {
+    position: absolute;
+    left: 12px;
+    color: rgb(240, 89, 34);
+    font-size: 16px;
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+.search-input {
+    height: 30px;
+    border-color: rgb(240, 89, 34);
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    padding-left: 40px;
+    padding-right: 10px;
+    border: 2px solid rgb(240, 89, 34);
+    font-size: 14px;
+}
+
+.search-input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+
+.text-box{
+    display: flex;
+    position: relative;
+    border: 1px solid red;
+    height: 500px;
+    width: 500px;
+    top: 200px;
+    right: 1100px;
+    flex-shrink: 0;
+    border: none;
+}
+.heading{
+    color: white;
+    font-size: 40px;
+}
+.text{
+    position: relative;
+    top: 205px;
+    right: 220px;
+    color: white;
+    font-family: Arial;
+    font-size: 13px;
+}
+.join-button{
+    height: 35px;
+    background-color: orange;
+    width: 100px;
+    position: relative;
+    top: 330px;
+    right: 400px;
+    flex-shrink: 0;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-family: Arial;
+    font-weight: bold;
+    outline-width: 3px;
+    outline-style: outset;
+    outline-color: orange;
+    transition: all 0.5s;
+}
+.join-button:hover{
+background-color: orangered;
+transform: scale(1.1);
+}
+.join-button:active{
+    opacity: 0.8;
+}
+.signup-box{
+    height: 380px;
+    width: 300px;
+    border: 1px solid red;
+    display: flex;
+    flex-shrink: 0;
+    position: relative;
+    right: 800px;
+    top: 200px;
+    background-color: rgb(0, 0, 0);
+    opacity: 0.8;
+    border-radius: 10px;
+}
+.login-here{
+    color: white;
+    position: relative;
+    border: 1px solid white;
+    height: 30px;
+    width: 240px;
+    color: orange;
+    background-color: white;
+    border-radius: 10px;
+   text-align: center;
+   padding-top: 7px;
+   font-weight: bold;
+   font-family: Arial;
+}
+
+/* Login form styles (matches site theme) */
+.login-form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 24px 16px;
+    align-items: center;
+}
+
+.login-form input[type="email"],
+.login-form input[type="password"]{
+    width: 240px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid rgba(255,255,255,0.25);
+    background-color: #fff;
+    color: #000;
+    font-family: Arial;
+}
+
+.login-form input[type="email"]::placeholder,
+.login-form input[type="password"]::placeholder{
+    color: #666;
+}
+
+.form-row{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-family: Arial;
+    font-size: 13px;
+}
+
+.remember input[type="checkbox"]{
+    margin-right: 6px;
+}
+
+.forgot{
+    color: orange;
+    text-decoration: none;
+}
+.forgot:hover{
+    text-decoration: underline;
+}
+
+.login-button{
+    width: 240px;
+    height: 40px;
+    background-color: orange;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+     outline-width: 3px;
+    outline-style: outset;
+    outline-color: orange;
+}
+.login-button:hover{
+    background-color: orangered;
+}
+.login-button:active{
+    opacity: 0.8;
+}
+.visually-hidden{
+    position: absolute !important;
+    height: 1px; width: 1px;
+    overflow: hidden;
+    clip: rect(1px, 1px, 1px, 1px);
+    white-space: nowrap;
+}
+
+/* Social login styles */
+.social-login {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    width: 100%;
+}
+
+.login-with {
+    font-size: 14px;
+    color: white;
+    margin-bottom: 12px;
+    font-family: Arial;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.social-icon.google {
+    background-color: #db4437;
+    color: white;
+}
+
+.social-icon.google:hover {
+    background-color: #c1351c;
+    transform: scale(1.1);
+}
+
+.social-icon.facebook {
+    background-color: #4267B2;
+    color: white;
+}
+
+.social-icon.facebook:hover {
+    background-color: #365a99;
+    transform: scale(1.1);
+}
+
+.social-icon.twitter {
+    background-color: #1DA1F2;
+    color: white;
+}
+
+.social-icon.twitter:hover {
+    background-color: #1a8cd8;
+    transform: scale(1.1);
+}
+
+    
